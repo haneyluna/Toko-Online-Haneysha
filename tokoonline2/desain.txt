@@ -1,0 +1,83 @@
+
+## 🎨 **Halaman Depan (User)**
+
+### 1. **Landing Page / Beranda**
+
+* **Header**
+
+  * Logo toko (kiri)
+  * Menu navigasi: *Home*, *Produk*, *Keranjang*, *Login/Register* (kanan)
+  * Search bar produk di bawah header
+
+* **Banner**
+
+  * Gambar promo / highlight produk
+  * Tombol “Belanja Sekarang”
+
+* **Daftar Produk (Grid 3–4 kolom)**
+
+  * Card produk berisi: Gambar, Nama Produk, Harga
+  * Tombol “Tambah ke Keranjang”
+
+* **Footer**
+
+  * Informasi kontak, sosial media, syarat & ketentuan
+
+---
+
+### 2. **Halaman Keranjang**
+
+* Daftar produk yang sudah dipilih
+
+  * Gambar kecil produk, nama, harga, jumlah (dapat diubah), total harga per item
+  * Tombol “Hapus”
+* Bagian bawah: **Ringkasan Pesanan**
+
+  * Total harga keseluruhan
+  * Tombol **Checkout**
+
+---
+
+### 3. **Halaman Checkout (Wajib Daftar/Login)**
+
+* Jika user belum login → tampilkan form login/register (Email, Password, Nama, Alamat, No HP)
+* Jika sudah login → langsung ke form checkout
+* Form checkout berisi:
+
+  * Alamat pengiriman
+  * Metode pembayaran (COD / Transfer / e-Wallet)
+  * Ringkasan pesanan
+  * Tombol **Pesan Sekarang**
+
+---
+
+## 🎨 **Halaman Admin**
+
+### 1. **Dashboard**
+
+* Statistik singkat: jumlah user, jumlah pesanan, jumlah produk, total pendapatan
+* Menu sidebar: *Produk*, *Pesanan*, *User*, *Laporan*
+
+---
+
+### 2. **Manajemen Produk**
+
+* Tabel daftar produk: ID, Nama, Harga, Stok, Status
+* Tombol **Tambah Produk**
+* Tombol **Edit** & **Hapus** per baris
+
+---
+
+### 3. **Manajemen Pesanan**
+
+* Tabel pesanan: ID Pesanan, Nama User, Produk, Total, Status (Menunggu, Diproses, Selesai)
+* Tombol **Update Status**
+
+---
+
+### 4. **Manajemen User**
+
+* Tabel user: ID, Nama, Email, No HP, Status (aktif/nonaktif)
+* Tombol **Nonaktifkan / Aktifkan**
+
+---

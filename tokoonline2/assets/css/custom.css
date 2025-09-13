@@ -1,0 +1,117 @@
+/*
+ * Custom CSS for Toko Kue Online
+ * by Gemini
+ */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Nunito:wght@400;700&display=swap');
+
+/* Define Color Palette */
+:root {
+    --bg-light: #FFF9E6; /* Lighter version of Pastel Yellow */
+    --text-dark: #4A2E2A; /* Dark Brown */
+    --primary-pink: #FFB6C1; /* Light Pink, slightly darker than pastel */
+    --accent-blue: #BFEFFF; /* Baby Blue */
+    --cta-orange: #F9A800; /* Bright Orange */
+    --card-bg: #FFFFFF;
+    --navbar-bg: #d1457e; /* A sweet, striking pink/magenta */
+}
+
+/* General Body Styles */
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    padding-top: 70px; /* Adjust for fixed navbar height */
+}
+
+/* Navbar */
+.navbar.bg-dark {
+    background-color: var(--navbar-bg) !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-family: 'Indie Flower', cursive;
+    font-weight: 700;
+    font-size: 1.8rem; /* Slightly larger for the cute font */
+}
+
+/* Banner Header */
+header.bg-light {
+    background: linear-gradient(135deg, var(--primary-pink), var(--accent-blue));
+    border-radius: 20px !important;
+    padding: 3rem 2rem !important;
+    color: var(--card-bg);
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+header.bg-light h1 {
+    font-family: 'Indie Flower', cursive;
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-pink);
+    border-color: var(--primary-pink);
+    color: var(--text-dark);
+    font-weight: 700;
+}
+.btn-primary:hover {
+    background-color: #ff9ab0;
+    border-color: #ff9ab0;
+    color: var(--text-dark);
+}
+
+.btn-success {
+    background-color: var(--cta-orange);
+    border-color: var(--cta-orange);
+    color: var(--card-bg);
+    font-weight: 700;
+}
+.btn-success:hover {
+    background-color: #e09700;
+    border-color: #e09700;
+}
+
+/* Product Cards */
+.product-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--card-bg);
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+.product-card .card-img-top {
+    border-radius: 15px 15px 0 0;
+    height: 220px;
+    object-fit: contain; /* Changed from cover to contain */
+    padding: 10px; /* Add some padding around the image */
+    background-color: #fff; /* Ensure a clean background for the image */
+}
+.product-card .card-title {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--navbar-bg);
+}
+.product-card .card-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.product-card .card-footer {
+    background-color: transparent;
+    border-top: none;
+}
+
+/* Main Content Area */
+main h2 {
+    font-family: 'Indie Flower', cursive;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--navbar-bg);
+}
+
